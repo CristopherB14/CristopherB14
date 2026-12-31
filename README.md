@@ -39,14 +39,14 @@ That's where I work. I learn how the work really gets done, redesign it with the
     <td width="50%"><a href="https://github.com/CristopherB14/invoice-match"><img src="assets/cards/invoice-match.svg" alt="Invoice Match" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/CristopherB14/klaro-finance"><img src="assets/cards/klaro.svg" alt="Klaro" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/CristopherB14/finanzas-personales"><img src="assets/cards/klaro.svg" alt="Klaro" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/CristopherB14/stockcare"><img src="assets/cards/stockcare.svg" alt="StockCare" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/CristopherB14/insitu-real-estate"><img src="assets/cards/insitu.svg" alt="InSitu" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/CristopherB14/InSitu"><img src="assets/cards/insitu.svg" alt="InSitu" width="100%" /></a></td>
     <td width="50%" valign="middle">
       <b>Also on my profile</b><br />
-      <a href="https://github.com/CristopherB14/early-in-the-morning">Early in the Morning</a>: an interactive story built in Twine<br />
+      <a href="https://github.com/CristopherB14/createYourStory">Early in the Morning</a>: an interactive story built in Twine<br />
       <a href="https://github.com/CristopherB14/me-after-you">Me After You</a>: a peer-support forum with Firebase
     </td>
   </tr>
